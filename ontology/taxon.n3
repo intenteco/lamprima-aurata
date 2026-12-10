@@ -1,0 +1,21 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/lamprima-aurata> a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Lamprima aurata" ;
+    dwc:vernacularName "Golden stag beetle" ;
+    dwc:family "Lucanidae" ;
+    dwc:order "Coleoptera" ;
+    ecopunk:adultBodyLengthM "0.025"^^xsd:double ;
+    ecopunk:adultMassKg "0.001"^^xsd:double ;
+    ecopunk:bodyPlan "hexapod" ;
+    ecopunk:note "metallic gold-green male with enlarged forward mandibles. Dimensions are published handbook midpoints for rigging, not a survey of a private site. Observation is non-violent." .
+
+<https://ecopunk.org/entity/taxa/lamprima-aurata> ecopunk:hasAffordance <https://ecopunk.org/entity/taxa/lamprima-aurata#trigger_buzz_pollination> ,
+    <https://ecopunk.org/entity/taxa/lamprima-aurata#trigger_myrmecochory_seed_carry> ,
+    <https://ecopunk.org/entity/taxa/lamprima-aurata#trigger_eucalypt_canopy_alighting> ,
+    <https://ecopunk.org/entity/taxa/lamprima-aurata#trigger_nonviolent_alert_retreat> .
+<https://ecopunk.org/entity/taxa/lamprima-aurata> ecopunk:hasSocket <https://ecopunk.org/entity/taxa/lamprima-aurata#socket_tarsus_ground> ,
+    <https://ecopunk.org/entity/taxa/lamprima-aurata#socket_mandible_carry> ,
+    <https://ecopunk.org/entity/taxa/lamprima-aurata#socket_perch> .
