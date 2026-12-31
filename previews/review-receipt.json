@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 136576,
-    "path": "\\\\?\\C:\\github\\eco-intent\\lamprima-aurata\\dist\\lamprima-aurata.10d",
+    "path": "\\/?/<workspace>/eco-intent/lamprima-aurata/dist/lamprima-aurata.10d",
     "sha256": "afab566e01c283c04bcfea6da04b613af00308eab491360774a333ed627a80db"
   },
   "textures": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/lamprima-aurata",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/lamprima-aurata",
   "slug": "lamprima-aurata",
   "title": "Golden stag beetle (Lamprima aurata)",
   "source_repo": "eco-intent",

@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/lamprima-aurata"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/lamprima-aurata"
 "@type": "HypermediaAssetManifest"
 name: "lamprima-aurata"
 slug: "lamprima-aurata"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:dbcaf52a9ae1c42b0d7379564355e1160dd7b336c16c9547d4e4d8d4fdc9933f"
   pre_upgrade_sha256: "dbcaf52a9ae1c42b0d7379564355e1160dd7b336c16c9547d4e4d8d4fdc9933f"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0083, 0.0, -0.0136]
+  aabb_max_m: [0.0083, 0.0168, 0.0153]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
