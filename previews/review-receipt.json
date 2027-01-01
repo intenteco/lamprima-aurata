@@ -19,7 +19,7 @@
       0.008379999548196793,
       0.0008449996821582317
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 1,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 8064,
     "vertex_count": 4124,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 136576,
-    "path": "\\/?/<workspace>/eco-intent/lamprima-aurata/dist/lamprima-aurata.10d",
-    "sha256": "afab566e01c283c04bcfea6da04b613af00308eab491360774a333ed627a80db"
+    "bytes": 1178752,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\lamprima-aurata\\subd\\export\\lamprima-aurata-pbr.10d",
+    "sha256": "9be7478ff586bfab5fde8f355c299ca6f5d9982cb8396f74737f566568a4e17b"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 154466,
+      "bytes": 4776678,
       "camera_distance_applied": 0.052592162042856216,
       "camera_distance_requested": 0.052592162042856216,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "02845a11ab85b3da09d9f2fffb22e7328690a8e0c124dfcd52301b1549c3d795",
+      "sha256": "f09059d0d2ed7c2e67c7a4206624f233a147d697ec5d645358757e2f82aeb1fa",
       "width": 2048
     },
     {
-      "bytes": 144808,
+      "bytes": 4777532,
       "camera_distance_applied": 0.052592162042856216,
       "camera_distance_requested": 0.052592162042856216,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "c7152f1dbc0b7bc5da1b9908f7ac18dda73350c93a272436b4b5af8bc4622ac6",
+      "sha256": "0e994d19c69ed7dbb600eb07be515ea98aaebe93d714241fe425c7f3748dcf98",
       "width": 2048
     },
     {
-      "bytes": 137093,
+      "bytes": 4744377,
       "camera_distance_applied": 0.052592162042856216,
       "camera_distance_requested": 0.052592162042856216,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "979f2c20c781ccf487cce4edbc96396732cb35632b33ed171b1dceced6a90b14",
+      "sha256": "455ab7e3427ef164559bb5cda338cc8ab1ca9a070370765c546ffbec521d935e",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-17",
-  "slug": "lamprima-aurata",
-  "inspected_by_generator": false
+  ]
 }
